@@ -1,0 +1,6 @@
+{
+  "name": "SoleCraft Retail",
+  "description": "Full-stack Retail Footwear Shop Management & Real-Time Customer Catalog powered by React, Hono, Cloudflare D1, and Cloudflare R2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

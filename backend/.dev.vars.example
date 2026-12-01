@@ -1,0 +1,11 @@
+# ==============================================================================
+# Wrangler Local Development Secrets (.dev.vars) Template
+# ==============================================================================
+# Copy this file to backend/.dev.vars before running `wrangler dev`.
+# backend/.dev.vars is gitignored and never deployed to Cloudflare.
+# In production, set secrets via `wrangler secret put <KEY>`.
+# ==============================================================================
+
+JWT_SECRET="CHANGE_ME_LOCAL_DEV_64_CHAR_RANDOM_SECRET"
+CORS_ORIGIN="http://localhost:3000"
+SETUP_SECRET="CHANGE_ME_LOCAL_MIN_24_CHAR_SETUP_SECRET"
