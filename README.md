@@ -24,6 +24,22 @@ All transactional state runs at the edge on **Cloudflare Workers + Hono + D1 (SQ
 
 ---
 
+## Product Preview
+
+### Customer Storefront — Live Floor Catalog (Desktop & Mobile)
+
+![Vishal Footwear Customer Portal — Live Floor Catalog across desktop and mobile](./docs/images/customer-portal-preview.jpg)
+
+> Zero-authentication walk-in floor catalog featuring live size-availability pills, dynamic discount badges, and bidirectional faceted filtering across desktop counter displays and mobile devices.
+
+### Owner Admin Portal — 8-Module Retail ERP (Desktop & Mobile)
+
+![Vishal Footwear Admin Portal — Retail ERP dashboard across desktop and mobile](./docs/images/admin-portal-preview.jpg)
+
+> Owner-only operations workspace unifying Footwear Inventory, POS Billing, Returns & Exchanges, Sales Tracking, Employees, Attendance, Commissions, and Monthly Payroll with full mobile navigation.
+
+---
+
 ## System Architecture & Tech Stack
 
 ### High-Level Architecture
@@ -132,6 +148,9 @@ The repository uses a **unified root dependency tree** (`package.json` and `vite
 ├── tsconfig.json                      # TypeScript compiler configuration
 ├── index.html                         # SPA HTML shell & Google Fonts (Alatsi, Instrument Sans, JetBrains Mono)
 ├── .env.example                       # Root environment variable template
+│
+├── docs/
+│   └── images/                        # Product preview thumbnails for README showcase
 │
 ├── src/                               # Vite entrypoint shim
 │   ├── main.tsx                       # React 19 root mount
