@@ -145,14 +145,21 @@ API_URL="http://127.0.0.1:8787/api/v1" node backend/scripts/setup-owner.mjs
 npm run dev
 ```
 
-> Looking for the full repository map, 17-table D1 schema, 10-group REST API reference, or Cloudflare production deployment steps? See **[`docs/TECHNICAL_GUIDE.md`](./docs/TECHNICAL_GUIDE.md)**.
-
 ---
 
-<div align="center">
+## Author & Links
 
 Built by **[Maniesh Gupta](https://github.com/manieshgupta)** · Powered by Cloudflare Workers, D1, R2 & Pages
 
-[Live Storefront](https://vishal-footwear.pages.dev) · [Technical Guide](./docs/TECHNICAL_GUIDE.md) · [Back to top ↑](#vishal-footwear)
+- **Live App:** [https://vishal-footwear.pages.dev/](https://vishal-footwear.pages.dev/)
+- **GitHub:** [https://github.com/manieshgupta](https://github.com/manieshgupta)
+- **Repository:** [https://github.com/manieshgupta/Vishal-Footwear](https://github.com/manieshgupta/Vishal-Footwear)
+- **LinkedIn:** [https://linkedin.com/in/manieshgupta](https://linkedin.com/in/manieshgupta)
+- **Portfolio:** [https://manieshgupta.netlify.app/](https://manieshgupta.netlify.app/)
+- **Email:** [manieshgupta333@gmail.com](mailto:manieshgupta333@gmail.com)
 
-</div>
+---
+
+## License
+
+MIT
